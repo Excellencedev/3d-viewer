@@ -13,7 +13,6 @@ dist-ssr
 *.local
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -26,10 +25,10 @@ dist-ssr
 *storybook.log
 .aider*
 .vercel
-.env
 
 .yalc
 yalc.lock
 package-lock.json
 storybook-static
 repomix-output.txt
+config.bat
